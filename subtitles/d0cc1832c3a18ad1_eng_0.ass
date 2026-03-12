@@ -1,0 +1,599 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.68,0:00:11.85,Default,,0,0,0,,{\i1}[welder crackling]{\i0}
+Dialogue: 0,0:00:12.35,0:00:15.06,Default,,0,0,0,,{\i1}-[gentle music playing]{\i0}\N{\i1}-Hey, Dad, I did an experiment.{\i0}
+Dialogue: 0,0:00:15.14,0:00:18.39,Default,,0,0,0,,{\i1}By carefully exposing my turtles{\i0}\N{\i1}to select doses of radiation,{\i0}
+Dialogue: 0,0:00:18.47,0:00:20.05,Default,,0,0,0,,{\i1}I've begun transforming them{\i0}
+Dialogue: 0,0:00:20.14,0:00:22.81,Default,,0,0,0,,{\i1}into a radical, tubular{\i0}\N{\i1}crime-fighting team.{\i0}
+Dialogue: 0,0:00:22.89,0:00:23.72,Default,,0,0,0,,{\i1}Like on TV!{\i0}
+Dialogue: 0,0:00:23.81,0:00:27.56,Default,,0,0,0,,{\i1}Sweetie, that is so inventive{\i0}\N{\i1}and the cutest little experiment ever.{\i0}
+Dialogue: 0,0:00:28.14,0:00:30.02,Default,,0,0,0,,{\i1}Are you proud of me?{\i0}
+Dialogue: 0,0:00:30.51,0:00:31.72,Default,,0,0,0,,{\i1}Ha! Are you kidding?{\i0}
+Dialogue: 0,0:00:31.81,0:00:34.14,Default,,0,0,0,,{\i1}You just gave those turtles cancer.{\i0}
+Dialogue: 0,0:00:34.22,0:00:35.05,Default,,0,0,0,,{\i1}-[laughs]{\i0}\N{\i1}-What?{\i0}
+Dialogue: 0,0:00:35.14,0:00:36.93,Default,,0,0,0,,{\i1}Yeah. What were you thinking?{\i0}
+Dialogue: 0,0:00:37.01,0:00:39.72,Default,,0,0,0,,{\i1}You just Chernobyled their insides{\i0}\N{\i1}into turtle soup.{\i0}
+Dialogue: 0,0:00:39.81,0:00:40.77,Default,,0,0,0,,{\i1}Even Mipsy?{\i0}
+Dialogue: 0,0:00:41.97,0:00:43.30,Default,,0,0,0,,{\i1}Especially Mipsy.{\i0}
+Dialogue: 0,0:00:43.39,0:00:45.22,Default,,0,0,0,,{\i1}Mipsy is gonna die, honey.{\i0}
+Dialogue: 0,0:00:45.31,0:00:47.27,Default,,0,0,0,,{\i1}[laughs] Oh gosh, what a cute idea.{\i0}
+Dialogue: 0,0:00:47.35,0:00:48.98,Default,,0,0,0,,{\i1}Stupid but cute.{\i0}
+Dialogue: 0,0:00:49.68,0:00:52.72,Default,,0,0,0,,{\i1}Okay, kid,{\i0}\N{\i1}let's go put down your turtles together.{\i0}
+Dialogue: 0,0:00:52.81,0:00:54.94,Default,,0,0,0,,{\i1}[sniffles, cries]{\i0}
+Dialogue: 0,0:00:55.01,0:00:58.22,Default,,0,0,0,,{\i1}[Ninja Turtle 1]{\i0}<span style="style2"> Whoa, look out,{\i0}\N<span style="style2">Michelangelo. A cyberbully.{\i0}
+Dialogue: 0,0:00:58.31,0:00:59.27,Default,,0,0,0,,{\i1}On fleek.{\i0}
+Dialogue: 0,0:00:59.35,0:01:01.23,Default,,0,0,0,,{\i1}Hey, do you have any cranberry juice?{\i0}
+Dialogue: 0,0:01:01.31,0:01:04.77,Default,,0,0,0,,{\i1}-Maybe in your secret woman stash?{\i0}\N{\i1}-Figure out your own mixer, Dad.{\i0}
+Dialogue: 0,0:01:04.85,0:01:08.02,Default,,0,0,0,,{\i1}I have an important job keeping{\i0}\N{\i1}the entire world together, remember?{\i0}
+Dialogue: 0,0:01:08.10,0:01:11.39,Default,,0,0,0,,{\i1}Aw, that's cute.{\i0}\N{\i1}I figured they would've fired you by now.{\i0}
+Dialogue: 0,0:01:11.47,0:01:12.43,Default,,0,0,0,,{\i1}I mean, I got canned,{\i0}
+Dialogue: 0,0:01:12.51,0:01:16.05,Default,,0,0,0,,{\i1}and genetically speaking,{\i0}\N{\i1}you're half as good as me, so…{\i0}
+Dialogue: 0,0:01:16.14,0:01:18.89,Default,,0,0,0,,{\i1}Sometimes, the thought that we're related{\i0}
+Dialogue: 0,0:01:18.97,0:01:20.26,Default,,0,0,0,,{\i1}keeps me up at night!{\i0}
+Dialogue: 0,0:01:20.35,0:01:21.43,Default,,0,0,0,,{\i1}[eerie music plays]{\i0}
+Dialogue: 0,0:01:22.06,0:01:24.19,Default,,0,0,0,,{\i1}Classic Ridley rage issues.{\i0}
+Dialogue: 0,0:01:24.26,0:01:25.93,Default,,0,0,0,,{\i1}You're definitely my girl!{\i0}
+Dialogue: 0,0:01:26.01,0:01:28.97,Default,,0,0,0,,{\i1}[Ninja Turtle 1]{\i0}<span style="style2"> Whoa,{\i0}\N<span style="style2">Leo's TikTok is deadass lit!{\i0}
+Dialogue: 0,0:01:29.06,0:01:30.60,Default,,0,0,0,,{\i1}Jesus, they're still making these?{\i0}
+Dialogue: 0,0:01:30.68,0:01:32.39,Default,,0,0,0,,{\i1}[Ninja Turtle 2] {\i0}<span style="style2">Yaass, Krang!{\i0}
+Dialogue: 0,0:01:32.47,0:01:35.55,Default,,0,0,0,,{\i1}[electronic music playing]{\i0}
+Dialogue: 0,0:01:55.18,0:01:56.56,Default,,0,0,0,,{\i1}[ringtone plays]{\i0}
+Dialogue: 0,0:01:56.64,0:01:59.60,Default,,0,0,0,,{\i1}-[upbeat music playing on headphones]{\i0}\N{\i1}-[groans]{\i0}
+Dialogue: 0,0:01:59.68,0:02:01.31,Default,,0,0,0,,{\i1}[Rand's voice] {\i0}<span style="style2">Reagan, pick up the phone.{\i0}
+Dialogue: 0,0:02:01.39,0:02:03.85,Default,,0,0,0,,{\i1}That's right. I changed your ringtone{\i0}\N{\i1}when you were sleeping.{\i0}
+Dialogue: 0,0:02:03.93,0:02:05.93,Default,,0,0,0,,{\i1}-Are you gonna get that?{\i0}\N{\i1}-[Rand's voice]{\i0}<span style="style2"> Pick it up.{\i0}
+Dialogue: 0,0:02:06.01,0:02:07.34,Default,,0,0,0,,{\i1}Pick it up.{\i0}
+Dialogue: 0,0:02:09.43,0:02:10.26,Default,,0,0,0,,{\i1}[sighs]{\i0}
+Dialogue: 0,0:02:10.35,0:02:13.35,Default,,0,0,0,,{\i1}Hey, Reagan,{\i0}\N{\i1}I think you dropped your smile.{\i0}
+Dialogue: 0,0:02:13.43,0:02:15.22,Default,,0,0,0,,{\i1}[laughs] Oh! What have I got here?{\i0}
+Dialogue: 0,0:02:15.31,0:02:16.69,Default,,0,0,0,,{\i1}[laughs]{\i0}
+Dialogue: 0,0:02:16.76,0:02:18.51,Default,,0,0,0,,{\i1}Oh God, it's not working.{\i0}
+Dialogue: 0,0:02:18.60,0:02:21.48,Default,,0,0,0,,{\i1}Ever have those mornings where you start{\i0}\N{\i1}pulling at the mental thread{\i0}
+Dialogue: 0,0:02:21.56,0:02:23.14,Default,,0,0,0,,{\i1}that your entire life could be different{\i0}
+Dialogue: 0,0:02:23.22,0:02:25.97,Default,,0,0,0,,{\i1}if maybe you hadn't been raised{\i0}\N{\i1}by such an asshole?{\i0}
+Dialogue: 0,0:02:26.06,0:02:26.89,Default,,0,0,0,,{\i1}Mmm.{\i0}
+Dialogue: 0,0:02:26.97,0:02:31.01,Default,,0,0,0,,{\i1}No. My drive-to-work{\i0}<span style="style2"> Jock Jams {\i0}{\i1}megamix{\i0}\N{\i1}keeps the bad thoughts far away.{\i0}
+Dialogue: 0,0:02:31.10,0:02:35.27,Default,,0,0,0,,{\i1}Guess I'll just throw myself{\i0}\N{\i1}into whatever inane job we're doing next.{\i0}
+Dialogue: 0,0:02:35.35,0:02:37.77,Default,,0,0,0,,{\i1}Probably something dumb{\i0}\N{\i1}like going to the moon.{\i0}
+Dialogue: 0,0:02:37.85,0:02:39.06,Default,,0,0,0,,{\i1}Good news, team.{\i0}
+Dialogue: 0,0:02:39.14,0:02:41.10,Default,,0,0,0,,{\i1}Today, you're going to the moon!{\i0}
+Dialogue: 0,0:02:41.18,0:02:42.26,Default,,0,0,0,,{\i1}[all groan]{\i0}
+Dialogue: 0,0:02:42.35,0:02:44.18,Default,,0,0,0,,{\i1}But didn't we fake the moon landing?{\i0}
+Dialogue: 0,0:02:44.26,0:02:47.97,Default,,0,0,0,,{\i1}[chuckles] It is so hard to keep track{\i0}\N{\i1}of what's real and what's fake here.{\i0}
+Dialogue: 0,0:02:48.06,0:02:49.94,Default,,0,0,0,,{\i1}-Hi, Sasquatch.{\i0}\N{\i1}-[Sasquatch grunts]{\i0}
+Dialogue: 0,0:02:50.01,0:02:52.18,Default,,0,0,0,,{\i1}I can never find an inroad with that guy.{\i0}
+Dialogue: 0,0:02:52.26,0:02:54.47,Default,,0,0,0,,{\i1}Haven't you watched{\i0}\N{\i1}the moon-landing orientation film?{\i0}
+Dialogue: 0,0:02:54.56,0:02:57.89,Default,,0,0,0,,{\i1}Why did we even kidnap Ken Burns{\i0}\N{\i1}if no one's watched the movie?{\i0}
+Dialogue: 0,0:02:58.39,0:03:02.02,Default,,0,0,0,,{\i1}[Ken Burns] {\i0}<span style="style2">In 1962, President Kennedy{\i0}\N<span style="style2">had a dream to reach the moon.{\i0}
+Dialogue: 0,0:03:02.10,0:03:05.39,Default,,0,0,0,,{\i1}Mostly because he'd achieved{\i0}\N{\i1}every sexual experience on Earth{\i0}
+Dialogue: 0,0:03:05.47,0:03:07.64,Default,,0,0,0,,{\i1}and wanted to see what space sex was like.{\i0}
+Dialogue: 0,0:03:07.72,0:03:11.26,Default,,0,0,0,,{\an8}{\i1}We choose to go to the moon{\i0}\N{\i1}not because it is easy{\i0}
+Dialogue: 0,0:03:11.35,0:03:13.18,Default,,0,0,0,,{\an8}{\i1}but because I am hard.{\i0}
+Dialogue: 0,0:03:13.26,0:03:14.22,Default,,0,0,0,,{\i1}[Myc] Ha ha. Nice.{\i0}
+Dialogue: 0,0:03:14.31,0:03:18.06,Default,,0,0,0,,{\i1}[Ken Burns] {\i0}<span style="style2">But the lure of casual sex{\i0}\N<span style="style2">proved too much for the astronauts,{\i0}
+Dialogue: 0,0:03:18.14,0:03:21.85,Default,,0,0,0,,{\i1}who created a free-love commune{\i0}\N{\i1}and refused to return home.{\i0}
+Dialogue: 0,0:03:21.93,0:03:24.18,Default,,0,0,0,,{\i1}To avoid a national PR disaster,{\i0}
+Dialogue: 0,0:03:24.26,0:03:26.72,Default,,0,0,0,,{\i1}the shadow government{\i0}\N{\i1}recruited crisis actors{\i0}
+Dialogue: 0,0:03:26.81,0:03:28.48,Default,,0,0,0,,{\i1}to play the rogue astronauts.{\i0}
+Dialogue: 0,0:03:28.56,0:03:30.94,Default,,0,0,0,,{\i1}Kubrick was hired to fake the return trip,{\i0}
+Dialogue: 0,0:03:31.01,0:03:34.09,Default,,0,0,0,,{\i1}and the moon{\i0}\N{\i1}was privately declared a hostile nation.{\i0}
+Dialogue: 0,0:03:34.18,0:03:37.56,Default,,0,0,0,,{\i1}The rogue colony still exists to this day.{\i0}
+Dialogue: 0,0:03:37.64,0:03:38.97,Default,,0,0,0,,{\i1}I'm Ken Burns.{\i0}
+Dialogue: 0,0:03:39.06,0:03:41.52,Default,,0,0,0,,{\i1}If you're watching,{\i0}\N{\i1}please, someone help me.{\i0}
+Dialogue: 0,0:03:41.60,0:03:42.68,Default,,0,0,0,,{\i1}I've been trapped in here…{\i0}
+Dialogue: 0,0:03:42.76,0:03:45.09,Default,,0,0,0,,{\i1}Blah, blah, blah,{\i0}\N{\i1}lots of sobbing. You get the gist.{\i0}
+Dialogue: 0,0:03:45.18,0:03:48.97,Default,,0,0,0,,{\i1}We lost communication{\i0}\N{\i1}with Aldrin's Moontopia 30 years ago{\i0}
+Dialogue: 0,0:03:49.06,0:03:51.48,Default,,0,0,0,,{\i1}until today's distress signal.{\i0}
+Dialogue: 0,0:03:51.56,0:03:54.06,Default,,0,0,0,,{\i1}[Myc, sarcastically] Ooh,{\i0}\N{\i1}a deep-space distress call.{\i0}
+Dialogue: 0,0:03:54.14,0:03:56.72,Default,,0,0,0,,{\i1}Very sci-fi. I'm super invested.{\i0}
+Dialogue: 0,0:03:56.81,0:03:59.98,Default,,0,0,0,,{\i1}They could be finally willing{\i0}\N{\i1}to surrender. Or it's a trap.{\i0}
+Dialogue: 0,0:04:00.06,0:04:01.14,Default,,0,0,0,,{\i1}We'll need two volunteers.{\i0}
+Dialogue: 0,0:04:01.22,0:04:04.43,Default,,0,0,0,,{\i1}Be warned,{\i0}\N{\i1}this is a near-suicide mission in space.{\i0}
+Dialogue: 0,0:04:04.51,0:04:06.93,Default,,0,0,0,,{\i1}You may never see your families again.{\i0}
+Dialogue: 0,0:04:07.01,0:04:09.14,Default,,0,0,0,,{\i1}-I'm in.{\i0}\N{\i1}-I repeat, you could die.{\i0}
+Dialogue: 0,0:04:09.22,0:04:10.97,Default,,0,0,0,,{\i1}I'm already dead inside.{\i0}
+Dialogue: 0,0:04:11.06,0:04:12.94,Default,,0,0,0,,{\i1}-Road trip!{\i0}\N{\i1}-[pop music plays on headphones]{\i0}
+Dialogue: 0,0:04:13.01,0:04:15.30,Default,,0,0,0,,{\i1}♪ Brett likes to slam the jam ♪{\i0}
+Dialogue: 0,0:04:15.39,0:04:17.18,Default,,0,0,0,,{\i1}♪ {\i0}<span style="style2">Myc likes to slam the jam ♪{\i0}
+Dialogue: 0,0:04:17.26,0:04:18.97,Default,,0,0,0,,{\i1}♪ {\i0}<span style="style2">Ken Burns likes to what? ♪{\i0}
+Dialogue: 0,0:04:19.06,0:04:20.73,Default,,0,0,0,,{\i1}If I say "slam the jam,"{\i0}
+Dialogue: 0,0:04:20.81,0:04:22.48,Default,,0,0,0,,{\i1}will you let me live? {\i0}<span style="style1">[sobs]{\i0}
+Dialogue: 0,0:04:22.56,0:04:25.02,Default,,0,0,0,,{\i1}-Underwear, T-shirt, plasma rifle…{\i0}\N{\i1}-[sipping]{\i0}
+Dialogue: 0,0:04:25.10,0:04:26.18,Default,,0,0,0,,{\i1}Plasma rifle.{\i0}
+Dialogue: 0,0:04:26.26,0:04:29.89,Default,,0,0,0,,{\i1}Ah, I threw it in the trash for ya.{\i0}\N{\i1}It was based on bad science.{\i0}
+Dialogue: 0,0:04:29.97,0:04:31.97,Default,,0,0,0,,{\i1}Dad, you can't just throw{\i0}\N{\i1}my inventions away.{\i0}
+Dialogue: 0,0:04:32.06,0:04:34.73,Default,,0,0,0,,{\i1}I'm going to the moon,{\i0}\N{\i1}and I need this to shoot hippies.{\i0}
+Dialogue: 0,0:04:34.81,0:04:37.19,Default,,0,0,0,,{\i1}Or myself if an alien mates with my face.{\i0}
+Dialogue: 0,0:04:37.26,0:04:39.68,Default,,0,0,0,,{\i1}The moon? Worst dump I've ever been to.{\i0}
+Dialogue: 0,0:04:39.76,0:04:41.72,Default,,0,0,0,,{\i1}Yeah, right. When did you go to the moon?{\i0}
+Dialogue: 0,0:04:41.81,0:04:44.27,Default,,0,0,0,,{\i1}Your mother and I had a life{\i0}\N{\i1}before you came along,{\i0}
+Dialogue: 0,0:04:44.35,0:04:47.60,Default,,0,0,0,,{\i1}with low-gravity sex tourism,{\i0}\N{\i1}when she used to be fun.{\i0}
+Dialogue: 0,0:04:47.68,0:04:49.89,Default,,0,0,0,,{\i1}Ugh! This is why I'm going.{\i0}
+Dialogue: 0,0:04:49.97,0:04:53.14,Default,,0,0,0,,{\i1}In space, no one can hear{\i0}\N{\i1}their dad talk about boning their mom.{\i0}
+Dialogue: 0,0:04:53.22,0:04:56.14,Default,,0,0,0,,{\i1}While you're up there,{\i0}\N{\i1}find my sunglasses I left behind.{\i0}
+Dialogue: 0,0:04:56.22,0:04:58.01,Default,,0,0,0,,{\i1}Ray-Bans, gray lenses.{\i0}
+Dialogue: 0,0:04:58.10,0:05:00.52,Default,,0,0,0,,{\i1}I was wearing them{\i0}\N{\i1}during a threesome with your mom.{\i0}
+Dialogue: 0,0:05:01.10,0:05:03.10,Default,,0,0,0,,{\i1}Do you hear me talking{\i0}\N{\i1}about the threesome, honey?{\i0}
+Dialogue: 0,0:05:03.18,0:05:05.18,Default,,0,0,0,,{\i1}Threesome. Three…{\i0}
+Dialogue: 0,0:05:05.26,0:05:06.09,Default,,0,0,0,,{\i1}She's gone.{\i0}
+Dialogue: 0,0:05:06.18,0:05:08.76,Default,,0,0,0,,{\i1}-[upbeat music plays]{\i0}\N{\i1}-[camera shutter clicks]{\i0}
+Dialogue: 0,0:05:08.85,0:05:13.18,Default,,0,0,0,,{\i1}[Gigi] T-minus three, two, one. Ignition.{\i0}
+Dialogue: 0,0:05:13.26,0:05:14.97,Default,,0,0,0,,{\i1}[adventurous music playing]{\i0}
+Dialogue: 0,0:05:16.51,0:05:19.09,Default,,0,0,0,,{\i1}[Brett screaming]{\i0}
+Dialogue: 0,0:05:22.06,0:05:23.48,Default,,0,0,0,,{\i1}[Rand's voice] {\i0}<span style="style2">Reagan, pick up the--{\i0}
+Dialogue: 0,0:05:23.56,0:05:25.69,Default,,0,0,0,,{\i1}[panting] Oh God, I can't breathe.{\i0}
+Dialogue: 0,0:05:25.76,0:05:28.64,Default,,0,0,0,,{\i1}Oh God, I can finally breathe.{\i0}
+Dialogue: 0,0:05:28.72,0:05:30.80,Default,,0,0,0,,{\i1}What if the moon people{\i0}\N{\i1}capture and torture us?{\i0}
+Dialogue: 0,0:05:30.89,0:05:33.81,Default,,0,0,0,,{\i1}Or worse, they mistake me for a god{\i0}\N{\i1}and ask me to lead their society.{\i0}
+Dialogue: 0,0:05:33.89,0:05:35.06,Default,,0,0,0,,{\i1}That's too much pressure!{\i0}
+Dialogue: 0,0:05:35.14,0:05:39.27,Default,,0,0,0,,{\i1}No way an outpost{\i0}\N{\i1}founded by Moon Manson is still around.{\i0}
+Dialogue: 0,0:05:39.35,0:05:42.06,Default,,0,0,0,,{\i1}Fifty bucks says{\i0}\N{\i1}the SOS was triggered by a computer{\i0}
+Dialogue: 0,0:05:42.14,0:05:45.56,Default,,0,0,0,,{\i1}telling us these idiots{\i0}\N{\i1}ran out of lube and died. [sips]{\i0}
+Dialogue: 0,0:05:45.64,0:05:47.60,Default,,0,0,0,,{\i1}[funky music plays]{\i0}
+Dialogue: 0,0:05:50.51,0:05:54.01,Default,,0,0,0,,{\i1}I'll show you{\i0}\N{\i1}whose rifle doesn't work, Dad.{\i0}
+Dialogue: 0,0:05:54.10,0:05:57.02,Default,,0,0,0,,{\i1}-And I'll replant the American flag.{\i0}\N{\i1}-[triumphant music plays]{\i0}
+Dialogue: 0,0:05:57.10,0:05:58.85,Default,,0,0,0,,{\i1}Brett, that's a flag of Rasta Garfield.{\i0}
+Dialogue: 0,0:05:59.43,0:06:00.76,Default,,0,0,0,,{\i1}Damn it, CafePress.{\i0}
+Dialogue: 0,0:06:00.85,0:06:03.14,Default,,0,0,0,,{\i1}You've hoodwinked me for the last time.{\i0}
+Dialogue: 0,0:06:04.35,0:06:06.52,Default,,0,0,0,,{\i1}Wow, Earth looks so different from space.{\i0}
+Dialogue: 0,0:06:06.60,0:06:10.81,Default,,0,0,0,,{\i1}[Reagan] Yeah, NASA spends a fortune{\i0}\N{\i1}photoshopping Atlantis out of photos.{\i0}
+Dialogue: 0,0:06:11.31,0:06:15.94,Default,,0,0,0,,{\i1}The signal's getting stronger.{\i0}\N{\i1}Keep an eye out for beads and lava lamps.{\i0}
+Dialogue: 0,0:06:16.01,0:06:18.64,Default,,0,0,0,,{\i1}-[astronaut] Stop right there…{\i0}\N{\i1}-[Reagan and Brett gasp]{\i0}
+Dialogue: 0,0:06:19.14,0:06:21.64,Default,,0,0,0,,{\i1}[dramatic music plays]{\i0}
+Dialogue: 0,0:06:21.72,0:06:24.64,Default,,0,0,0,,{\i1}…and welcome yourself to the moon.{\i0}
+Dialogue: 0,0:06:25.22,0:06:27.55,Default,,0,0,0,,{\i1}-Just the man we came here to see.{\i0}\N{\i1}-[plasma rifle loads]{\i0}
+Dialogue: 0,0:06:27.64,0:06:29.43,Default,,0,0,0,,{\i1}[excitedly] Ah! Buzz Lightyear!{\i0}
+Dialogue: 0,0:06:29.51,0:06:31.05,Default,,0,0,0,,{\i1}[laughs] Close enough.{\i0}
+Dialogue: 0,0:06:31.14,0:06:33.85,Default,,0,0,0,,{\i1}Buzz Aldrin,{\i0}\N{\i1}the first second man on the moon.{\i0}
+Dialogue: 0,0:06:33.93,0:06:35.81,Default,,0,0,0,,{\i1}Welcome to our little Moontopia.{\i0}
+Dialogue: 0,0:06:35.89,0:06:38.10,Default,,0,0,0,,{\i1}Yeah, we've seen the sex cult,{\i0}\N{\i1}Buzz, and we are not…{\i0}
+Dialogue: 0,0:06:38.18,0:06:39.06,Default,,0,0,0,,{\i1}[ethereal music plays]{\i0}
+Dialogue: 0,0:06:39.14,0:06:40.35,Default,,0,0,0,,{\i1}[Reagan] …impressed.{\i0}
+Dialogue: 0,0:06:41.18,0:06:43.47,Default,,0,0,0,,{\i1}You're free to roam.{\i0}\N{\i1}Just stay away from the dark side.{\i0}
+Dialogue: 0,0:06:43.56,0:06:45.19,Default,,0,0,0,,{\i1}That's where the moon Nazis are,{\i0}
+Dialogue: 0,0:06:45.26,0:06:46.76,Default,,0,0,0,,{\i1}and they are political.{\i0}
+Dialogue: 0,0:06:47.47,0:06:49.51,Default,,0,0,0,,{\i1}I wonder what they're gonna do{\i0}\N{\i1}with the fake Buzz.{\i0}
+Dialogue: 0,0:06:49.60,0:06:50.73,Default,,0,0,0,,{\i1}[doorbell rings]{\i0}
+Dialogue: 0,0:06:51.31,0:06:52.48,Default,,0,0,0,,{\i1}Melvin Stupowitz?{\i0}
+Dialogue: 0,0:06:52.56,0:06:54.48,Default,,0,0,0,,{\i1}Sorry, my friend,{\i0}\N{\i1}no one here by that name.{\i0}
+Dialogue: 0,0:06:54.56,0:06:57.39,Default,,0,0,0,,{\i1}Though we are both made from stardust.{\i0}
+Dialogue: 0,0:06:57.47,0:06:59.14,Default,,0,0,0,,{\i1}Cut the shtick, Stupowitz.{\i0}
+Dialogue: 0,0:06:59.22,0:07:00.35,Default,,0,0,0,,{\i1}We're from Cognito.{\i0}
+Dialogue: 0,0:07:01.14,0:07:03.43,Default,,0,0,0,,{\i1}[sighs] Come on in.{\i0}
+Dialogue: 0,0:07:04.01,0:07:06.59,Default,,0,0,0,,{\i1}What do you mean I'm canceled?{\i0}\N{\i1}I took every note.{\i0}
+Dialogue: 0,0:07:06.68,0:07:09.81,Default,,0,0,0,,{\i1}Why don't I just punch{\i0}\N{\i1}another conspiracy theorist in the face?{\i0}
+Dialogue: 0,0:07:09.89,0:07:12.27,Default,,0,0,0,,{\i1}Hey, hey, I could make Buzz more dynamic.{\i0}
+Dialogue: 0,0:07:12.35,0:07:14.43,Default,,0,0,0,,{\i1}What if the character wore roller skates?{\i0}
+Dialogue: 0,0:07:14.51,0:07:16.43,Default,,0,0,0,,{\i1}It's over, Melvin.{\i0}\N{\i1}The real Buzz is coming back,{\i0}
+Dialogue: 0,0:07:16.51,0:07:18.43,Default,,0,0,0,,{\i1}and we can't have{\i0}\N{\i1}two Buzzes running around,{\i0}
+Dialogue: 0,0:07:18.51,0:07:20.84,Default,,0,0,0,,{\i1}especially after three Tupacs got loose.{\i0}
+Dialogue: 0,0:07:20.93,0:07:23.47,Default,,0,0,0,,{\i1}But I've been Buzz Aldrin{\i0}\N{\i1}for over 50 years.{\i0}
+Dialogue: 0,0:07:23.56,0:07:24.81,Default,,0,0,0,,{\i1}I have grandkids.{\i0}
+Dialogue: 0,0:07:24.89,0:07:26.35,Default,,0,0,0,,{\i1}I'll really miss deceiving.{\i0}
+Dialogue: 0,0:07:26.43,0:07:28.31,Default,,0,0,0,,{\i1}This isn't a negotiation.{\i0}
+Dialogue: 0,0:07:28.39,0:07:30.10,Default,,0,0,0,,{\i1}Tomorrow, you're gonna show up at Cognito,{\i0}
+Dialogue: 0,0:07:30.18,0:07:32.93,Default,,0,0,0,,{\i1}get a new face,{\i0}\N{\i1}and, if you're lucky, maybe a new role.{\i0}
+Dialogue: 0,0:07:33.01,0:07:34.72,Default,,0,0,0,,{\i1}I heard a spicy rumor{\i0}
+Dialogue: 0,0:07:34.81,0:07:37.02,Default,,0,0,0,,{\i1}we're about to start casting{\i0}\N{\i1}for World War III.{\i0}
+Dialogue: 0,0:07:37.10,0:07:40.60,Default,,0,0,0,,{\i1}Apparently, this time{\i0}\N{\i1}the Americans will be the bad guys.{\i0}
+Dialogue: 0,0:07:40.68,0:07:42.72,Default,,0,0,0,,{\i1}-[joyful music playing]{\i0}\N{\i1}-[boy laughing]{\i0}
+Dialogue: 0,0:07:49.35,0:07:50.43,Default,,0,0,0,,{\i1}[Moontopians] Your Highness.{\i0}
+Dialogue: 0,0:07:50.51,0:07:52.76,Default,,0,0,0,,{\i1}-Wow!{\i0}\N{\i1}-I don't understand.{\i0}
+Dialogue: 0,0:07:52.85,0:07:55.48,Default,,0,0,0,,{\i1}Cognito told me{\i0}\N{\i1}this was some kind of sex cult.{\i0}
+Dialogue: 0,0:07:55.56,0:07:56.73,Default,,0,0,0,,{\i1}Originally, yes.{\i0}
+Dialogue: 0,0:07:56.81,0:07:58.73,Default,,0,0,0,,{\i1}But when my good friend Neil Armstrong{\i0}
+Dialogue: 0,0:07:58.81,0:08:01.10,Default,,0,0,0,,{\i1}died in the great orgy avalanche,{\i0}
+Dialogue: 0,0:08:01.18,0:08:02.60,Default,,0,0,0,,{\i1}bless his horny soul,{\i0}
+Dialogue: 0,0:08:02.68,0:08:04.81,Default,,0,0,0,,{\an8}{\i1}we decided to turn our sex-periments{\i0}
+Dialogue: 0,0:08:04.89,0:08:06.68,Default,,0,0,0,,{\an8}{\i1}into experiments.{\i0}
+Dialogue: 0,0:08:06.76,0:08:08.72,Default,,0,0,0,,{\i1}-Hi, girls.{\i0}\N{\i1}-[moon ladies] Hey, Buzz.{\i0}
+Dialogue: 0,0:08:08.81,0:08:11.44,Default,,0,0,0,,{\i1}I've created cigarettes that cure cancer.{\i0}
+Dialogue: 0,0:08:11.93,0:08:13.10,Default,,0,0,0,,{\i1}And our lack of gravity{\i0}
+Dialogue: 0,0:08:13.18,0:08:15.51,Default,,0,0,0,,{\i1}damn near slows{\i0}\N{\i1}the aging process to a halt.{\i0}
+Dialogue: 0,0:08:15.60,0:08:19.06,Default,,0,0,0,,{\i1}-Thanks for the Moontopia, Buzz.{\i0}\N{\i1}-Have a great after-moon.{\i0}
+Dialogue: 0,0:08:19.14,0:08:20.60,Default,,0,0,0,,{\i1}Don't moon-tion it.{\i0}
+Dialogue: 0,0:08:20.68,0:08:23.60,Default,,0,0,0,,{\i1}Oh, I should probably explain{\i0}\N{\i1}some of the lunar lingo up here.{\i0}
+Dialogue: 0,0:08:23.68,0:08:26.89,Default,,0,0,0,,{\i1}See, what you do is you take{\i0}\N{\i1}a regular word and put "moon" in it,{\i0}
+Dialogue: 0,0:08:26.97,0:08:27.97,Default,,0,0,0,,{\i1}kind of wherever.{\i0}
+Dialogue: 0,0:08:28.06,0:08:30.19,Default,,0,0,0,,{\i1}Wow, such a rich culture.{\i0}
+Dialogue: 0,0:08:30.26,0:08:32.26,Default,,0,0,0,,{\i1}[energy powers down]{\i0}
+Dialogue: 0,0:08:33.56,0:08:35.64,Default,,0,0,0,,{\i1}Dagnabbit. That SOS we sent you{\i0}
+Dialogue: 0,0:08:35.72,0:08:36.93,Default,,0,0,0,,{\i1}was for our energy grid.{\i0}
+Dialogue: 0,0:08:37.01,0:08:38.26,Default,,0,0,0,,{\i1}Damn thing's on the fritz{\i0}
+Dialogue: 0,0:08:38.35,0:08:40.23,Default,,0,0,0,,{\i1}since the moon Nazis attacked.{\i0}
+Dialogue: 0,0:08:40.31,0:08:43.02,Default,,0,0,0,,{\i1}Have you tried shooting them?{\i0}\N{\i1}It works for Earth Nazis.{\i0}
+Dialogue: 0,0:08:43.10,0:08:46.18,Default,,0,0,0,,{\i1}My God,{\i0}\N{\i1}is this a zero-point fusion generator?{\i0}
+Dialogue: 0,0:08:46.26,0:08:49.26,Default,,0,0,0,,{\i1}Looks like they sent us{\i0}\N{\i1}just the right person to help.{\i0}
+Dialogue: 0,0:08:49.35,0:08:50.68,Default,,0,0,0,,{\i1}Oh, thanks.{\i0}
+Dialogue: 0,0:08:50.76,0:08:53.51,Default,,0,0,0,,{\i1}I'm not used to people{\i0}\N{\i1}noticing or appreciating my work{\i0}
+Dialogue: 0,0:08:53.60,0:08:54.77,Default,,0,0,0,,{\i1}in any shape or form.{\i0}
+Dialogue: 0,0:08:54.85,0:08:56.27,Default,,0,0,0,,{\i1}-[crashing]{\i0}\N{\i1}-[Brett gasps]{\i0}
+Dialogue: 0,0:08:56.35,0:08:57.98,Default,,0,0,0,,{\i1}-[air swooshing]{\i0}\N{\i1}-[dog barking]{\i0}
+Dialogue: 0,0:08:58.47,0:08:59.30,Default,,0,0,0,,{\i1}[barks]{\i0}
+Dialogue: 0,0:08:59.76,0:09:01.80,Default,,0,0,0,,{\i1}-[barking]{\i0}\N{\i1}-[gasps] Oh no!{\i0}
+Dialogue: 0,0:09:03.39,0:09:06.27,Default,,0,0,0,,{\i1}Dad?! You fucking stowed away?{\i0}
+Dialogue: 0,0:09:06.35,0:09:09.77,Default,,0,0,0,,{\i1}Okay, before you get all judgy,{\i0}\N{\i1}you weren't looking for my glasses,{\i0}
+Dialogue: 0,0:09:09.85,0:09:11.60,Default,,0,0,0,,{\i1}so this is sorta your fault.{\i0}
+Dialogue: 0,0:09:11.68,0:09:14.35,Default,,0,0,0,,{\i1}Even in space,{\i0}\N{\i1}I can't get any space from you!{\i0}
+Dialogue: 0,0:09:14.43,0:09:17.35,Default,,0,0,0,,{\i1}-At least the locals are happy to see me.{\i0}\N{\i1}-[siren wails]{\i0}
+Dialogue: 0,0:09:17.43,0:09:18.31,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:09:18.39,0:09:20.68,Default,,0,0,0,,{\i1}Rand Ridley. I'd kick your ass,{\i0}
+Dialogue: 0,0:09:20.76,0:09:23.93,Default,,0,0,0,,{\i1}but it looks like 30 years of gravity{\i0}\N{\i1}have done enough damage.{\i0}
+Dialogue: 0,0:09:24.01,0:09:26.68,Default,,0,0,0,,{\i1}Wow. Congrats{\i0}\N{\i1}on making it through a whole sentence{\i0}
+Dialogue: 0,0:09:26.76,0:09:28.39,Default,,0,0,0,,{\i1}without forcing a moon pun.{\i0}
+Dialogue: 0,0:09:28.47,0:09:29.68,Default,,0,0,0,,{\i1}You two know each other?{\i0}
+Dialogue: 0,0:09:29.76,0:09:33.47,Default,,0,0,0,,{\i1}How could I forget the guy who infected{\i0}\N{\i1}the whole colony with syphilis?{\i0}
+Dialogue: 0,0:09:33.56,0:09:37.10,Default,,0,0,0,,{\i1}And how can {\i0}<span style="style2">I{\i0}{\i1} forget the guy{\i0}\N{\i1}who slept with my fucking wife?{\i0}
+Dialogue: 0,0:09:37.18,0:09:39.68,Default,,0,0,0,,{\i1}-What?{\i0}\N{\i1}-[Buzz] Quit living in the past.{\i0}
+Dialogue: 0,0:09:39.76,0:09:41.26,Default,,0,0,0,,{\i1}That was 30 years ago.{\i0}
+Dialogue: 0,0:09:41.35,0:09:43.06,Default,,0,0,0,,{\i1}Thirty years?{\i0}
+Dialogue: 0,0:09:43.14,0:09:46.39,Default,,0,0,0,,{\i1}[both] I can't believe I'm still dealing{\i0}\N{\i1}with your bullshit, Rand.{\i0}
+Dialogue: 0,0:09:46.47,0:09:48.72,Default,,0,0,0,,{\i1}You're almost as annoying{\i0}\N{\i1}as my weak bladder,{\i0}
+Dialogue: 0,0:09:48.81,0:09:50.81,Default,,0,0,0,,{\i1}which some say is genetic.{\i0}
+Dialogue: 0,0:09:50.89,0:09:51.89,Default,,0,0,0,,{\i1}Oh my God.{\i0}
+Dialogue: 0,0:09:52.39,0:09:55.27,Default,,0,0,0,,{\i1}-Reagan, how… how old are you again?{\i0}\N{\i1}-Thirty, but who cares?{\i0}
+Dialogue: 0,0:09:55.35,0:09:58.35,Default,,0,0,0,,{\i1}-Why do you even wanna--{\i0}\N{\i1}-Just sayin' Buzz and your mom…{\i0}
+Dialogue: 0,0:09:58.43,0:09:59.72,Default,,0,0,0,,{\i1}…trapped in the '60s.{\i0}
+Dialogue: 0,0:09:59.81,0:10:00.64,Default,,0,0,0,,{\i1}Oh my God.{\i0}
+Dialogue: 0,0:10:00.72,0:10:03.80,Default,,0,0,0,,{\i1}-Buzz Aldrin might be my dad?{\i0}\N{\i1}-[dramatic music plays]{\i0}
+Dialogue: 0,0:10:03.89,0:10:04.93,Default,,0,0,0,,{\i1}Moon guards.{\i0}
+Dialogue: 0,0:10:05.01,0:10:07.43,Default,,0,0,0,,{\i1}Hands off me, moon hippies. [grunts]{\i0}
+Dialogue: 0,0:10:07.51,0:10:09.80,Default,,0,0,0,,{\i1}Your bullshit rock orbits my planet.{\i0}
+Dialogue: 0,0:10:09.89,0:10:10.72,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:10:11.51,0:10:14.01,Default,,0,0,0,,{\i1}I'm sorry about this, but your father is,{\i0}
+Dialogue: 0,0:10:14.10,0:10:15.56,Default,,0,0,0,,{\i1}excuse my moon lingo,{\i0}
+Dialogue: 0,0:10:15.64,0:10:17.10,Default,,0,0,0,,{\i1}a real shithead.{\i0}
+Dialogue: 0,0:10:17.18,0:10:19.68,Default,,0,0,0,,{\i1}We're gonna have to restrain him.{\i0}\N{\i1}Any objections?{\i0}
+Dialogue: 0,0:10:19.76,0:10:20.59,Default,,0,0,0,,{\i1}Ow!{\i0}
+Dialogue: 0,0:10:20.68,0:10:23.14,Default,,0,0,0,,{\i1}This won't be the first time{\i0}\N{\i1}I've arrested my dad.{\i0}
+Dialogue: 0,0:10:23.22,0:10:25.01,Default,,0,0,0,,{\i1}Just be glad he's wearing pants.{\i0}
+Dialogue: 0,0:10:25.10,0:10:27.23,Default,,0,0,0,,{\i1}[mysterious music playing]{\i0}
+Dialogue: 0,0:10:28.35,0:10:31.43,Default,,0,0,0,,{\i1}How could you not tell me{\i0}\N{\i1}that my real father is Buzz Aldrin?{\i0}
+Dialogue: 0,0:10:31.51,0:10:34.93,Default,,0,0,0,,{\i1}-Because he's not.{\i0}\N{\i1}-It's been so obvious all along.{\i0}
+Dialogue: 0,0:10:35.01,0:10:37.47,Default,,0,0,0,,{\i1}Your intelligence, your leadership skills,{\i0}
+Dialogue: 0,0:10:37.56,0:10:39.73,Default,,0,0,0,,{\i1}your love of leaving footprints on things.{\i0}
+Dialogue: 0,0:10:39.81,0:10:41.19,Default,,0,0,0,,{\i1}Oh, this is so stupid.{\i0}
+Dialogue: 0,0:10:41.26,0:10:44.39,Default,,0,0,0,,{\i1}You want a dad who's cool{\i0}\N{\i1}and handsome and has perfect hair?{\i0}
+Dialogue: 0,0:10:44.47,0:10:47.05,Default,,0,0,0,,{\i1}Yes. I could be related{\i0}\N{\i1}to a national hero,{\i0}
+Dialogue: 0,0:10:47.14,0:10:48.93,Default,,0,0,0,,{\i1}instead of a guy{\i0}\N{\i1}whose biggest contribution{\i0}
+Dialogue: 0,0:10:49.01,0:10:51.80,Default,,0,0,0,,{\i1}is the Wendy's bags{\i0}\N{\i1}I find behind the toilet.{\i0}
+Dialogue: 0,0:10:51.89,0:10:54.35,Default,,0,0,0,,{\i1}[introspective music plays]{\i0}
+Dialogue: 0,0:10:55.43,0:10:57.31,Default,,0,0,0,,{\i1}So, are you gonna tell Buzz?{\i0}
+Dialogue: 0,0:10:57.39,0:10:59.93,Default,,0,0,0,,{\i1}No, not yet. I will not have{\i0}\N{\i1}two deadbeat dads in my life.{\i0}
+Dialogue: 0,0:11:00.01,0:11:02.14,Default,,0,0,0,,{\i1}-[beeping]{\i0}\N{\i1}-I need to make sure he's worth it first.{\i0}
+Dialogue: 0,0:11:02.22,0:11:04.51,Default,,0,0,0,,{\i1}If he is, then my next move is obvious.{\i0}
+Dialogue: 0,0:11:04.60,0:11:06.48,Default,,0,0,0,,{\i1}Fix the energy grid on his sex colony{\i0}
+Dialogue: 0,0:11:06.56,0:11:09.23,Default,,0,0,0,,{\i1}so he has no choice{\i0}\N{\i1}but to love me like a daughter.{\i0}
+Dialogue: 0,0:11:09.31,0:11:11.77,Default,,0,0,0,,{\i1}[clicks] I would do the exact same thing.{\i0}
+Dialogue: 0,0:11:11.85,0:11:14.14,Default,,0,0,0,,{\i1}[both] Daddy issues, yeah!{\i0}
+Dialogue: 0,0:11:15.72,0:11:18.47,Default,,0,0,0,,{\i1}Reagan, I'm damn happy you agreed to help.{\i0}
+Dialogue: 0,0:11:18.56,0:11:21.19,Default,,0,0,0,,{\i1}Of course. I just have{\i0}\N{\i1}a few quick diagnostic questions{\i0}
+Dialogue: 0,0:11:21.26,0:11:22.09,Default,,0,0,0,,{\i1}about the grid.{\i0}
+Dialogue: 0,0:11:22.18,0:11:26.35,Default,,0,0,0,,{\i1}So, what is your fuel source{\i0}\N{\i1}and your relationship to alcohol?{\i0}
+Dialogue: 0,0:11:26.43,0:11:27.60,Default,,0,0,0,,{\i1}I drink in moderation.{\i0}
+Dialogue: 0,0:11:27.68,0:11:31.31,Default,,0,0,0,,{\i1}I sleep standing up while jogging,{\i0}\N{\i1}and you have to stay hydrated for that.{\i0}
+Dialogue: 0,0:11:31.39,0:11:34.35,Default,,0,0,0,,{\i1}-[growling]{\i0}\N{\i1}-Betty Crocker Christ!{\i0}
+Dialogue: 0,0:11:35.85,0:11:37.93,Default,,0,0,0,,{\i1}-[man yells]{\i0}\N{\i1}-What is that monstrosity?{\i0}
+Dialogue: 0,0:11:38.01,0:11:40.64,Default,,0,0,0,,{\i1}Moonworms.{\i0}\N{\i1}Where do you think craters come from?{\i0}
+Dialogue: 0,0:11:40.72,0:11:42.39,Default,,0,0,0,,{\i1}NASA's covered them up for years,{\i0}
+Dialogue: 0,0:11:42.47,0:11:44.89,Default,,0,0,0,,{\i1}just like{\i0}\N{\i1}the secret ninth planet Shmercury.{\i0}
+Dialogue: 0,0:11:44.97,0:11:48.01,Default,,0,0,0,,{\i1}-[groans] Thanks for the heads-up, NASA.{\i0}\N{\i1}-[growls]{\i0}
+Dialogue: 0,0:11:48.10,0:11:52.23,Default,,0,0,0,,{\i1}I'm the second man on the moon,{\i0}\N{\i1}but I'll be the first to kick your ass.{\i0}
+Dialogue: 0,0:11:52.31,0:11:53.27,Default,,0,0,0,,{\i1}[moonworm growling]{\i0}
+Dialogue: 0,0:11:55.56,0:11:56.94,Default,,0,0,0,,{\i1}Tuck your shoulder, Reagan.{\i0}
+Dialogue: 0,0:11:57.01,0:11:58.14,Default,,0,0,0,,{\i1}Square your hips.{\i0}
+Dialogue: 0,0:11:58.22,0:11:59.55,Default,,0,0,0,,{\i1}[plasma rifle cocks]{\i0}
+Dialogue: 0,0:11:59.64,0:12:00.52,Default,,0,0,0,,{\i1}[fires]{\i0}
+Dialogue: 0,0:12:03.51,0:12:04.43,Default,,0,0,0,,{\i1}-[both chuckling]{\i0}\N{\i1}-Hey.{\i0}
+Dialogue: 0,0:12:04.51,0:12:07.14,Default,,0,0,0,,{\i1}Incredible shooting, slugger.{\i0}\N{\i1}You're a natural.{\i0}
+Dialogue: 0,0:12:07.22,0:12:09.30,Default,,0,0,0,,{\i1}You just wrestled a moonworm.{\i0}
+Dialogue: 0,0:12:09.39,0:12:13.10,Default,,0,0,0,,{\i1}The only thing my dad wrestles with{\i0}\N{\i1}is the childproof cap on his Vicodin.{\i0}
+Dialogue: 0,0:12:13.18,0:12:16.10,Default,,0,0,0,,{\i1}You remind me of myself{\i0}\N{\i1}but female and younger.{\i0}
+Dialogue: 0,0:12:16.18,0:12:18.10,Default,,0,0,0,,{\i1}If only there was a word for that.{\i0}
+Dialogue: 0,0:12:18.18,0:12:19.60,Default,,0,0,0,,{\i1}-[inspirational music plays]{\i0}\N{\i1}-Uh-huh.{\i0}
+Dialogue: 0,0:12:19.68,0:12:21.76,Default,,0,0,0,,{\i1}-Oh, the Moon Day Fair!{\i0}\N{\i1}-[carnival music playing]{\i0}
+Dialogue: 0,0:12:21.85,0:12:25.48,Default,,0,0,0,,{\i1}How about a detour{\i0}\N{\i1}for some floating root beer floats?{\i0}
+Dialogue: 0,0:12:25.56,0:12:27.10,Default,,0,0,0,,{\i1}[inspirational music plays]{\i0}
+Dialogue: 0,0:12:27.18,0:12:29.10,Default,,0,0,0,,{\i1}[Rand] Goddamn Aldrin.{\i0}
+Dialogue: 0,0:12:29.18,0:12:32.22,Default,,0,0,0,,{\i1}When I get free, I'll kick his ass{\i0}\N{\i1}from here to Shmercury.{\i0}
+Dialogue: 0,0:12:32.31,0:12:35.77,Default,,0,0,0,,{\i1}I'm not a wires expert,{\i0}\N{\i1}but don't we need those to get home?{\i0}
+Dialogue: 0,0:12:35.85,0:12:38.52,Default,,0,0,0,,{\i1}Right now I need them{\i0}\N{\i1}to finish this DNA sequencer.{\i0}
+Dialogue: 0,0:12:38.60,0:12:41.89,Default,,0,0,0,,{\i1}It'll prove to Reagan{\i0}\N{\i1}that I'm her dad once and for all.{\i0}
+Dialogue: 0,0:12:41.97,0:12:44.05,Default,,0,0,0,,{\i1}Ah, an emotional mission. Love it.{\i0}
+Dialogue: 0,0:12:44.14,0:12:45.47,Default,,0,0,0,,{\i1}Screw you. I-- Wait.{\i0}
+Dialogue: 0,0:12:45.56,0:12:47.14,Default,,0,0,0,,{\i1}[heartfelt music plays]{\i0}
+Dialogue: 0,0:12:47.22,0:12:50.05,Default,,0,0,0,,{\i1}Aren't you gonna tell me{\i0}\N{\i1}that I'm a deadbeat asshole{\i0}
+Dialogue: 0,0:12:50.14,0:12:52.43,Default,,0,0,0,,{\i1}who makes Alec Baldwin look reasonable?{\i0}
+Dialogue: 0,0:12:52.51,0:12:53.76,Default,,0,0,0,,{\i1}Well, you're the genius, so…{\i0}
+Dialogue: 0,0:12:53.85,0:12:55.81,Default,,0,0,0,,{\i1}[grunts] …how many wires do you need?{\i0}
+Dialogue: 0,0:12:55.89,0:12:57.60,Default,,0,0,0,,{\i1}Finally, some damn respect.{\i0}
+Dialogue: 0,0:12:57.68,0:13:00.68,Default,,0,0,0,,{\i1}Hey, any dad of my friend{\i0}\N{\i1}is a dad of mine.{\i0}
+Dialogue: 0,0:13:00.76,0:13:03.76,Default,,0,0,0,,{\i1}All right, let me out{\i0}\N{\i1}so we can raid the commune for parts.{\i0}
+Dialogue: 0,0:13:03.85,0:13:06.64,Default,,0,0,0,,{\i1}Come on, it'll be fun.{\i0}\N{\i1}We can replant that flag.{\i0}
+Dialogue: 0,0:13:06.72,0:13:09.85,Default,,0,0,0,,{\i1}Okay, but only if you tousle{\i0}\N{\i1}my hair approvingly.{\i0}
+Dialogue: 0,0:13:09.93,0:13:12.51,Default,,0,0,0,,{\i1}I still never got that "attaboy" from J.R.{\i0}
+Dialogue: 0,0:13:12.60,0:13:13.43,Default,,0,0,0,,{\i1}Deal.{\i0}
+Dialogue: 0,0:13:14.72,0:13:16.89,Default,,0,0,0,,{\i1}This means war. [clears throat]{\i0}
+Dialogue: 0,0:13:16.97,0:13:18.35,Default,,0,0,0,,{\i1}No, I got a better one.{\i0}
+Dialogue: 0,0:13:18.43,0:13:20.06,Default,,0,0,0,,{\i1}This{\i0}<span style="style2"> means {\i0}{\i1}war.{\i0}
+Dialogue: 0,0:13:20.14,0:13:21.10,Default,,0,0,0,,{\i1}[Myc] Sound colder.{\i0}
+Dialogue: 0,0:13:21.18,0:13:23.43,Default,,0,0,0,,{\i1}World War III is gonna be with Antarctica{\i0}
+Dialogue: 0,0:13:23.51,0:13:25.59,Default,,0,0,0,,{\i1}to get their precious walrus oil.{\i0}
+Dialogue: 0,0:13:25.68,0:13:26.93,Default,,0,0,0,,{\i1}Ugh. Next.{\i0}
+Dialogue: 0,0:13:27.56,0:13:29.64,Default,,0,0,0,,{\i1}I thought I told you{\i0}\N{\i1}to handle the Melvin problem!{\i0}
+Dialogue: 0,0:13:29.72,0:13:32.76,Default,,0,0,0,,{\i1}-He's just running late.{\i0}\N{\i1}-He's not late. He's on late night!{\i0}
+Dialogue: 0,0:13:32.85,0:13:34.02,Default,,0,0,0,,{\i1}[audience laughing]{\i0}
+Dialogue: 0,0:13:34.10,0:13:36.98,Default,,0,0,0,,{\i1}[laughing] So, Buzz, you said you had{\i0}\N{\i1}something special to share with us?{\i0}
+Dialogue: 0,0:13:37.06,0:13:39.48,Default,,0,0,0,,{\i1}That's right, Jimmy.{\i0}\N{\i1}And please, call me Melvin.{\i0}
+Dialogue: 0,0:13:39.56,0:13:42.98,Default,,0,0,0,,{\i1}I've just been playing Buzz Aldrin{\i0}\N{\i1}on behalf of the shadow government{\i0}
+Dialogue: 0,0:13:43.06,0:13:44.19,Default,,0,0,0,,{\i1}for 50 years,{\i0}
+Dialogue: 0,0:13:44.26,0:13:46.01,Default,,0,0,0,,{\i1}and now they wanna can me.{\i0}
+Dialogue: 0,0:13:46.10,0:13:48.68,Default,,0,0,0,,{\an8}{\i1}All the details{\i0}\N{\i1}are right here in this book I wrote{\i0}
+Dialogue: 0,0:13:48.76,0:13:51.59,Default,,0,0,0,,{\i1}and the sequel,{\i0}<span style="style2">{\an8} If I Didn't 2: New Moon.{\i0}
+Dialogue: 0,0:13:51.68,0:13:52.97,Default,,0,0,0,,{\i1}It gets a little steamy.{\i0}
+Dialogue: 0,0:13:53.06,0:13:54.31,Default,,0,0,0,,{\i1}Son of a bitch.{\i0}
+Dialogue: 0,0:13:54.39,0:13:55.85,Default,,0,0,0,,{\i1}-[phone vibrating]{\i0}\N{\i1}-[yelps]{\i0}
+Dialogue: 0,0:13:56.43,0:13:59.64,Default,,0,0,0,,{\i1}That midlife crisis actor{\i0}\N{\i1}is gonna blow my standing with the Robes.{\i0}
+Dialogue: 0,0:13:59.72,0:14:01.18,Default,,0,0,0,,{\i1}Do something!{\i0}
+Dialogue: 0,0:14:01.26,0:14:03.76,Default,,0,0,0,,{\i1}Patch me through to sleeper agent 0816.{\i0}
+Dialogue: 0,0:14:03.85,0:14:05.64,Default,,0,0,0,,{\i1}-[eerie music plays]{\i0}\N{\i1}-Code word, scene break.{\i0}
+Dialogue: 0,0:14:05.72,0:14:08.43,Default,,0,0,0,,{\i1}[laughs] Okay, join us{\i0}\N{\i1}after the break when I will be…{\i0}
+Dialogue: 0,0:14:08.51,0:14:10.84,Default,,0,0,0,,{\i1}-[beeps]{\i0}\N{\i1}-[in robotic voice] …recalling Melvin.{\i0}
+Dialogue: 0,0:14:11.35,0:14:13.27,Default,,0,0,0,,{\i1}[Myc] Fallon's a sleeper agent?{\i0}
+Dialogue: 0,0:14:13.35,0:14:15.31,Default,,0,0,0,,{\i1}Why do you think{\i0}\N{\i1}Fallon laughs all the time?{\i0}
+Dialogue: 0,0:14:15.39,0:14:17.18,Default,,0,0,0,,{\i1}The CIA broke his damn brain.{\i0}
+Dialogue: 0,0:14:17.26,0:14:19.43,Default,,0,0,0,,{\i1}-[funky music playing]{\i0}\N{\i1}-[screams]{\i0}
+Dialogue: 0,0:14:19.51,0:14:20.34,Default,,0,0,0,,{\i1}[yells]{\i0}
+Dialogue: 0,0:14:20.85,0:14:22.02,Default,,0,0,0,,{\i1}[Jimmy grunting]{\i0}
+Dialogue: 0,0:14:22.60,0:14:23.98,Default,,0,0,0,,{\i1}-[grunts]{\i0}\N{\i1}-[shushing]{\i0}
+Dialogue: 0,0:14:24.06,0:14:26.14,Default,,0,0,0,,{\i1}-[gun cocks, fires]{\i0}\N{\i1}-[audience cheering]{\i0}
+Dialogue: 0,0:14:26.22,0:14:28.22,Default,,0,0,0,,{\i1}Fuck! We finally met our match,{\i0}
+Dialogue: 0,0:14:28.31,0:14:30.89,Default,,0,0,0,,{\i1}and he's a 92-year-old man{\i0}\N{\i1}on roller skates.{\i0}
+Dialogue: 0,0:14:30.97,0:14:32.43,Default,,0,0,0,,{\i1}[eerie music plays]{\i0}
+Dialogue: 0,0:14:32.51,0:14:34.76,Default,,0,0,0,,{\i1}[chuckling] Reagan, you are a gas.{\i0}
+Dialogue: 0,0:14:34.85,0:14:37.60,Default,,0,0,0,,{\i1}Well, I sure hope I'm oxygen{\i0}\N{\i1}and not argon.{\i0}
+Dialogue: 0,0:14:37.68,0:14:40.51,Default,,0,0,0,,{\an8}{\i1}-Oh! [laughing]{\i0}\N{\i1}-[laughing]{\i0}
+Dialogue: 0,0:14:40.60,0:14:43.35,Default,,0,0,0,,{\an8}{\i1}There. Buzz's DNA, ripe for the stealing.{\i0}
+Dialogue: 0,0:14:43.85,0:14:46.68,Default,,0,0,0,,{\i1}Brett, I'm gonna need{\i0}\N<span style="style2">your{\i0}{\i1} specific talents{\i0}
+Dialogue: 0,0:14:46.76,0:14:48.68,Default,,0,0,0,,{\i1}to root around in the garbage for it.{\i0}
+Dialogue: 0,0:14:48.76,0:14:50.47,Default,,0,0,0,,{\i1}Anything for you, Moon Daddy.{\i0}
+Dialogue: 0,0:14:50.56,0:14:52.14,Default,,0,0,0,,{\i1}Don't call me Moon Daddy.{\i0}
+Dialogue: 0,0:14:52.22,0:14:53.10,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:14:54.06,0:14:54.89,Default,,0,0,0,,{\i1}Ha ha!{\i0}
+Dialogue: 0,0:14:54.97,0:14:57.64,Default,,0,0,0,,{\i1}Hopefully, in 30 minutes,{\i0}\N{\i1}Reagan's fake-daddy fantasy{\i0}
+Dialogue: 0,0:14:57.72,0:15:00.14,Default,,0,0,0,,{\i1}will blow up faster than Apollo 1.{\i0}
+Dialogue: 0,0:15:00.22,0:15:01.43,Default,,0,0,0,,{\i1}[Reagan laughing]{\i0}
+Dialogue: 0,0:15:01.51,0:15:04.59,Default,,0,0,0,,{\i1}Forgive the expression, Buzz,{\i0}\N{\i1}but you're so down-to-earth.{\i0}
+Dialogue: 0,0:15:04.68,0:15:07.14,Default,,0,0,0,,{\i1}Rand has never asked{\i0}\N{\i1}for my help with anything.{\i0}
+Dialogue: 0,0:15:07.22,0:15:09.55,Default,,0,0,0,,{\i1}Reagan, don't get stuck in his orbit.{\i0}
+Dialogue: 0,0:15:09.64,0:15:11.93,Default,,0,0,0,,{\i1}You can do amazing things on your own.{\i0}
+Dialogue: 0,0:15:12.72,0:15:15.14,Default,,0,0,0,,{\i1}-[triumphant music playing]{\i0}\N{\i1}-[Reagan] Done.{\i0}
+Dialogue: 0,0:15:15.22,0:15:17.22,Default,,0,0,0,,{\i1}Your energy is back online.{\i0}
+Dialogue: 0,0:15:17.31,0:15:18.85,Default,,0,0,0,,{\i1}[whirring]{\i0}
+Dialogue: 0,0:15:18.93,0:15:20.39,Default,,0,0,0,,{\i1}[moon ladies cheer]{\i0}
+Dialogue: 0,0:15:20.47,0:15:22.22,Default,,0,0,0,,{\i1}Bravo, Reagan.{\i0}
+Dialogue: 0,0:15:22.31,0:15:24.14,Default,,0,0,0,,{\i1}I'm proud of you.{\i0}
+Dialogue: 0,0:15:28.18,0:15:29.56,Default,,0,0,0,,{\i1}[quietly] Thanks, Dad.{\i0}
+Dialogue: 0,0:15:29.64,0:15:31.64,Default,,0,0,0,,{\i1}[Moontopians cheering]{\i0}
+Dialogue: 0,0:15:33.51,0:15:37.09,Default,,0,0,0,,{\i1}[DNA tester whirs, beeps]{\i0}\N<span style="style2">DNA results in 20 minutes.{\i0}
+Dialogue: 0,0:15:37.18,0:15:39.47,Default,,0,0,0,,{\i1}Ah! Stupid thing. Go faster.{\i0}
+Dialogue: 0,0:15:39.56,0:15:41.35,Default,,0,0,0,,{\i1}There it is! The flagpole.{\i0}
+Dialogue: 0,0:15:42.31,0:15:43.69,Default,,0,0,0,,{\i1}All right, make it quick.{\i0}
+Dialogue: 0,0:15:43.76,0:15:45.68,Default,,0,0,0,,{\i1}Night is when the moonworms feast.{\i0}
+Dialogue: 0,0:15:45.76,0:15:48.01,Default,,0,0,0,,{\i1}This is gonna kill on Snapchat.{\i0}
+Dialogue: 0,0:15:48.60,0:15:50.60,Default,,0,0,0,,{\i1}Rand, today has been fulfilling{\i0}
+Dialogue: 0,0:15:50.68,0:15:52.51,Default,,0,0,0,,{\i1}in ways I didn't think possible,{\i0}
+Dialogue: 0,0:15:52.60,0:15:55.56,Default,,0,0,0,,{\i1}and I was wondering if adult adoption is--{\i0}
+Dialogue: 0,0:15:55.64,0:15:57.81,Default,,0,0,0,,{\i1}[gasps] My sunglasses! [grunts]{\i0}
+Dialogue: 0,0:15:59.89,0:16:02.89,Default,,0,0,0,,{\i1}-Wait, what the hell?{\i0}\N{\i1}-[mysterious music plays]{\i0}
+Dialogue: 0,0:16:02.97,0:16:05.10,Default,,0,0,0,,{\i1}-[scary music plays]{\i0}\N{\i1}-[Rand] Neil Armstrong?{\i0}
+Dialogue: 0,0:16:05.18,0:16:07.35,Default,,0,0,0,,{\i1}Buzz said he died of a sex injury.{\i0}
+Dialogue: 0,0:16:08.18,0:16:09.10,Default,,0,0,0,,{\i1}[Rand] Oh my God!{\i0}
+Dialogue: 0,0:16:09.18,0:16:10.76,Default,,0,0,0,,{\i1}Neil Armstrong may be a thief,{\i0}
+Dialogue: 0,0:16:10.85,0:16:13.06,Default,,0,0,0,,{\i1}but Buzz Aldrin is a murderer.{\i0}
+Dialogue: 0,0:16:13.14,0:16:14.27,Default,,0,0,0,,{\i1}[both] Where's Reagan?{\i0}
+Dialogue: 0,0:16:14.85,0:16:15.68,Default,,0,0,0,,{\i1}[pop music playing]{\i0}
+Dialogue: 0,0:16:15.76,0:16:19.09,Default,,0,0,0,,{\i1}I have had such a great time{\i0}\N{\i1}with you today, Buzz,{\i0}
+Dialogue: 0,0:16:19.18,0:16:21.81,Default,,0,0,0,,{\i1}and there's something{\i0}\N{\i1}I've been meaning to share.{\i0}
+Dialogue: 0,0:16:21.89,0:16:24.02,Default,,0,0,0,,{\i1}I have something I wanna share too.{\i0}
+Dialogue: 0,0:16:24.72,0:16:26.01,Default,,0,0,0,,{\i1}This is phase two,{\i0}
+Dialogue: 0,0:16:26.10,0:16:28.64,Default,,0,0,0,,{\i1}expanding our city to the whole moon.{\i0}
+Dialogue: 0,0:16:28.72,0:16:30.39,Default,,0,0,0,,{\i1}Wow, free moon-iversity?{\i0}
+Dialogue: 0,0:16:30.47,0:16:31.68,Default,,0,0,0,,{\i1}Moon-iversal healthcare?{\i0}
+Dialogue: 0,0:16:31.76,0:16:33.64,Default,,0,0,0,,{\i1}A living moon-imum wage?{\i0}
+Dialogue: 0,0:16:33.72,0:16:35.85,Default,,0,0,0,,{\i1}Fuck, we are fucking up on Earth.{\i0}
+Dialogue: 0,0:16:35.93,0:16:38.39,Default,,0,0,0,,{\i1}But I can't make it happen alone.{\i0}
+Dialogue: 0,0:16:38.89,0:16:42.35,Default,,0,0,0,,{\i1}Are you saying{\i0}\N{\i1}you want me to stay up here forever?{\i0}
+Dialogue: 0,0:16:42.43,0:16:45.31,Default,,0,0,0,,{\i1}Do they really appreciate you{\i0}\N{\i1}back on Earth, Reagan?{\i0}
+Dialogue: 0,0:16:45.39,0:16:47.89,Default,,0,0,0,,{\i1}-[introspective music plays]{\i0}\N{\i1}-[Buzz] Does your crew respect you?{\i0}
+Dialogue: 0,0:16:47.97,0:16:48.80,Default,,0,0,0,,{\i1}[inaudible]{\i0}
+Dialogue: 0,0:16:48.89,0:16:50.56,Default,,0,0,0,,{\i1}[coworkers] Boo!{\i0}
+Dialogue: 0,0:16:51.10,0:16:52.31,Default,,0,0,0,,{\i1}[Buzz] {\i0}<span style="style2">Does your family?{\i0}
+Dialogue: 0,0:16:57.10,0:16:59.06,Default,,0,0,0,,{\i1}This could be your destiny.{\i0}
+Dialogue: 0,0:17:00.60,0:17:02.02,Default,,0,0,0,,{\i1}Okay. What the hell.{\i0}
+Dialogue: 0,0:17:02.10,0:17:03.43,Default,,0,0,0,,{\i1}-Really?{\i0}\N{\i1}-Hell yeah.{\i0}
+Dialogue: 0,0:17:03.51,0:17:06.47,Default,,0,0,0,,{\i1}Earth is overrated.{\i0}\N{\i1}They're about to nuke Antarctica anyway.{\i0}
+Dialogue: 0,0:17:06.56,0:17:09.31,Default,,0,0,0,,{\i1}-For the walrus oil, I assume?{\i0}\N{\i1}-Very valuable oil.{\i0}
+Dialogue: 0,0:17:10.81,0:17:12.64,Default,,0,0,0,,{\i1}Buzz, I have something to tell you.{\i0}
+Dialogue: 0,0:17:13.22,0:17:15.10,Default,,0,0,0,,{\i1}-[button clicks]{\i0}\N{\i1}-Listen, Buzz, I… I really…{\i0}
+Dialogue: 0,0:17:15.18,0:17:16.10,Default,,0,0,0,,{\i1}[sensual music plays]{\i0}
+Dialogue: 0,0:17:16.18,0:17:18.22,Default,,0,0,0,,{\i1}[Reagan] I don't know{\i0}\N{\i1}how to tell you this,{\i0}
+Dialogue: 0,0:17:18.31,0:17:21.31,Default,,0,0,0,,{\i1}but I think that I might be your…{\i0}
+Dialogue: 0,0:17:21.39,0:17:24.60,Default,,0,0,0,,{\i1}-Ah! What the fuck?!{\i0}\N{\i1}-You were gonna say moon-slut, right?{\i0}
+Dialogue: 0,0:17:24.68,0:17:26.85,Default,,0,0,0,,{\i1}Wait, what?{\i0}\N{\i1}Why would I call myself a moon-slut?!{\i0}
+Dialogue: 0,0:17:26.93,0:17:29.93,Default,,0,0,0,,{\i1}We went over this. You take a word,{\i0}\N{\i1}and you add "moon" in front of it?{\i0}
+Dialogue: 0,0:17:30.01,0:17:31.64,Default,,0,0,0,,{\i1}It's like a regular slut but on the moon.{\i0}
+Dialogue: 0,0:17:31.72,0:17:33.68,Default,,0,0,0,,{\i1}I know what a moon-slut is!{\i0}
+Dialogue: 0,0:17:33.76,0:17:36.84,Default,,0,0,0,,{\i1}I have been trying to tell you{\i0}\N{\i1}that I think I'm your daughter,{\i0}
+Dialogue: 0,0:17:36.93,0:17:37.97,Default,,0,0,0,,{\i1}you psycho!{\i0}
+Dialogue: 0,0:17:38.06,0:17:39.44,Default,,0,0,0,,{\i1}But that's, uh…{\i0}
+Dialogue: 0,0:17:40.06,0:17:40.89,Default,,0,0,0,,{\i1}Wow.{\i0}
+Dialogue: 0,0:17:40.97,0:17:43.76,Default,,0,0,0,,{\i1}I hope this won't get in the way{\i0}\N{\i1}of the deorbiting.{\i0}
+Dialogue: 0,0:17:43.85,0:17:44.98,Default,,0,0,0,,{\i1}The de-what now?{\i0}
+Dialogue: 0,0:17:45.06,0:17:47.10,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:17:53.06,0:17:54.39,Default,,0,0,0,,{\i1}-[rumbling]{\i0}\N{\i1}-What the shit?{\i0}
+Dialogue: 0,0:17:54.47,0:17:56.43,Default,,0,0,0,,{\i1}-{\i0}<span style="style1">Did you just move the moon?{\i0}\N<span style="style1">-Negatory.{\i0}
+Dialogue: 0,0:17:56.51,0:18:00.05,Default,,0,0,0,,{\i1}You{\i0}<span style="style1"> did, thanks to those nifty fuel cells{\i0}\N<span style="style1">you installed for me.{\i0}
+Dialogue: 0,0:18:00.14,0:18:01.22,Default,,0,0,0,,{\i1}Ah, shit.{\i0}
+Dialogue: 0,0:18:01.81,0:18:05.14,Default,,0,0,0,,{\i1}[Buzz] For too long,{\i0}\N{\i1}the moon has been in the Earth's shadow.{\i0}
+Dialogue: 0,0:18:05.22,0:18:09.05,Default,,0,0,0,,{\i1}It's time to reveal{\i0}\N{\i1}our superior society to the world{\i0}
+Dialogue: 0,0:18:09.14,0:18:13.14,Default,,0,0,0,,{\i1}by finally breaking the hell{\i0}\N{\i1}out of Earth's orbit.{\i0}
+Dialogue: 0,0:18:13.64,0:18:15.72,Default,,0,0,0,,{\i1}No moon? There will be no tide.{\i0}
+Dialogue: 0,0:18:15.81,0:18:17.56,Default,,0,0,0,,{\i1}Half the globe will be flooded.{\i0}
+Dialogue: 0,0:18:17.64,0:18:20.27,Default,,0,0,0,,{\i1}What will wolves howl at?{\i0}
+Dialogue: 0,0:18:20.35,0:18:21.27,Default,,0,0,0,,{\i1}Who cares?{\i0}
+Dialogue: 0,0:18:21.35,0:18:23.06,Default,,0,0,0,,{\i1}You're a fucking psycho.{\i0}
+Dialogue: 0,0:18:23.14,0:18:24.89,Default,,0,0,0,,{\i1}That's what Neil said.{\i0}
+Dialogue: 0,0:18:24.97,0:18:26.93,Default,,0,0,0,,{\i1}You may need a time-out.{\i0}
+Dialogue: 0,0:18:27.01,0:18:28.55,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:18:30.26,0:18:31.30,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:18:32.56,0:18:34.39,Default,,0,0,0,,{\i1}Moon guards, get her!{\i0}
+Dialogue: 0,0:18:38.51,0:18:39.34,Default,,0,0,0,,{\i1}[belches]{\i0}
+Dialogue: 0,0:18:46.01,0:18:47.26,Default,,0,0,0,,{\i1}Stand down, Melvin.{\i0}
+Dialogue: 0,0:18:47.35,0:18:49.02,Default,,0,0,0,,{\i1}[groans] How did you find me?{\i0}
+Dialogue: 0,0:18:49.10,0:18:51.73,Default,,0,0,0,,{\i1}It's all in your book.{\i0}\N{\i1}You ever hear of editing?{\i0}
+Dialogue: 0,0:18:51.81,0:18:55.69,Default,,0,0,0,,{\i1}I called it a tell-all, and I meant it.{\i0}\N{\i1}I'd rather die as a fake hero{\i0}
+Dialogue: 0,0:18:55.76,0:18:57.14,Default,,0,0,0,,{\i1}than live washed-up.{\i0}
+Dialogue: 0,0:18:57.22,0:18:58.60,Default,,0,0,0,,{\i1}Sweet Michael Bay,{\i0}
+Dialogue: 0,0:18:58.68,0:19:00.31,Default,,0,0,0,,{\i1}we're all getting washed-up!{\i0}
+Dialogue: 0,0:19:00.39,0:19:03.31,Default,,0,0,0,,{\i1}-Huh?{\i0}\N{\i1}-[all scream]{\i0}
+Dialogue: 0,0:19:04.06,0:19:06.27,Default,,0,0,0,,{\i1}-[tires screech]{\i0}\N{\i1}-[both] Buzz Aldrin is evil!{\i0}
+Dialogue: 0,0:19:06.35,0:19:07.52,Default,,0,0,0,,{\i1}Wait, you agree with me?{\i0}
+Dialogue: 0,0:19:07.60,0:19:10.18,Default,,0,0,0,,{\i1}He's trying to pull the moon{\i0}\N{\i1}out of Earth's orbit.{\i0}
+Dialogue: 0,0:19:10.26,0:19:12.34,Default,,0,0,0,,{\i1}And he's villainously horny.{\i0}
+Dialogue: 0,0:19:12.43,0:19:14.26,Default,,0,0,0,,{\i1}-[dramatic music playing]{\i0}\N{\i1}-She knows our plans!{\i0}
+Dialogue: 0,0:19:14.35,0:19:15.93,Default,,0,0,0,,{\i1}Don't let her get away!{\i0}
+Dialogue: 0,0:19:21.68,0:19:24.22,Default,,0,0,0,,{\i1}In 15 minutes,{\i0}\N{\i1}we'll know who the real father is.{\i0}
+Dialogue: 0,0:19:24.31,0:19:26.48,Default,,0,0,0,,{\i1}In 15 minutes,{\i0}\N{\i1}the gravitational disturbance{\i0}
+Dialogue: 0,0:19:26.56,0:19:28.39,Default,,0,0,0,,{\i1}will be enough to drown every continent.{\i0}
+Dialogue: 0,0:19:28.47,0:19:29.97,Default,,0,0,0,,{\i1}We need to shut down the grid.{\i0}
+Dialogue: 0,0:19:30.06,0:19:33.69,Default,,0,0,0,,{\i1}That sounds, um, time-sensitive.{\i0}\N{\i1}Can you guys pimp this thing out?{\i0}
+Dialogue: 0,0:19:33.76,0:19:35.14,Default,,0,0,0,,{\i1}-[both] Fine.{\i0}\N{\i1}-[grunts]{\i0}
+Dialogue: 0,0:19:35.22,0:19:37.43,Default,,0,0,0,,{\i1}All I wanted{\i0}\N{\i1}was a couple of days away from you.{\i0}
+Dialogue: 0,0:19:37.51,0:19:40.43,Default,,0,0,0,,{\i1}Yeah, and look what happened.{\i0}\N{\i1}You get duped by a con artist{\i0}
+Dialogue: 0,0:19:40.51,0:19:42.51,Default,,0,0,0,,{\i1}and almost destroy the Earth{\i0}\N{\i1}to win his approval.{\i0}
+Dialogue: 0,0:19:42.60,0:19:43.93,Default,,0,0,0,,{\i1}-Hand me--{\i0}\N{\i1}-[Reagan] Flush cutters?{\i0}
+Dialogue: 0,0:19:44.01,0:19:47.76,Default,,0,0,0,,{\i1}Oh, I can't imagine why I chased{\i0}\N{\i1}a fantasy of a supportive father.{\i0}
+Dialogue: 0,0:19:47.85,0:19:50.18,Default,,0,0,0,,{\i1}-I need the--{\i0}\N{\i1}-[Rand] Spanner wrench. Unsupportive?{\i0}
+Dialogue: 0,0:19:50.26,0:19:53.14,Default,,0,0,0,,{\i1}I built an entire DNA tester{\i0}\N{\i1}out of garbage{\i0}
+Dialogue: 0,0:19:53.22,0:19:54.60,Default,,0,0,0,,{\i1}just to prove you're my daughter.{\i0}
+Dialogue: 0,0:19:54.68,0:19:55.56,Default,,0,0,0,,{\i1}A nice gesture{\i0}
+Dialogue: 0,0:19:55.64,0:19:59.06,Default,,0,0,0,,{\i1}if I didn't know it was more about{\i0}\N{\i1}being right than being my father.{\i0}
+Dialogue: 0,0:19:59.14,0:20:00.89,Default,,0,0,0,,{\i1}-Can't it be both?{\i0}\N{\i1}-[rumbles]{\i0}
+Dialogue: 0,0:20:04.14,0:20:05.97,Default,,0,0,0,,{\i1}Brett, fend them off{\i0}\N{\i1}for as long as you can.{\i0}
+Dialogue: 0,0:20:06.64,0:20:09.43,Default,,0,0,0,,{\i1}[DNA tester] {\i0}<span style="style2">DNA results in two minutes.{\i0}
+Dialogue: 0,0:20:10.68,0:20:11.76,Default,,0,0,0,,{\i1}Here we go.{\i0}
+Dialogue: 0,0:20:11.85,0:20:13.31,Default,,0,0,0,,{\i1}[electricity crackling]{\i0}
+Dialogue: 0,0:20:14.10,0:20:15.10,Default,,0,0,0,,{\i1}Get them!{\i0}
+Dialogue: 0,0:20:15.60,0:20:18.56,Default,,0,0,0,,{\i1}-[grunts]{\i0}\N{\i1}-[screaming]{\i0}
+Dialogue: 0,0:20:18.64,0:20:19.47,Default,,0,0,0,,{\i1}[sizzles]{\i0}
+Dialogue: 0,0:20:19.56,0:20:22.27,Default,,0,0,0,,{\i1}Oh God. Sorry.{\i0}\N{\i1}Sorry, I don't know how I did that.{\i0}
+Dialogue: 0,0:20:22.35,0:20:25.52,Default,,0,0,0,,{\i1}Less force on the moon{\i0}\N{\i1}means their muscles atrophied.{\i0}
+Dialogue: 0,0:20:25.60,0:20:27.56,Default,,0,0,0,,{\i1}-You've got--{\i0}\N{\i1}-Earth strength!{\i0}
+Dialogue: 0,0:20:27.64,0:20:29.39,Default,,0,0,0,,{\i1}[hip-hop music playing]{\i0}
+Dialogue: 0,0:20:29.47,0:20:31.76,Default,,0,0,0,,{\i1}Wax on, wane off.{\i0}
+Dialogue: 0,0:20:31.85,0:20:32.93,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:20:33.01,0:20:34.47,Default,,0,0,0,,{\i1}See you crater.{\i0}
+Dialogue: 0,0:20:34.56,0:20:35.69,Default,,0,0,0,,{\i1}[screams]{\i0}
+Dialogue: 0,0:20:36.81,0:20:38.35,Default,,0,0,0,,{\i1}[screams, grunts]{\i0}
+Dialogue: 0,0:20:38.43,0:20:41.06,Default,,0,0,0,,{\i1}Welcome to Earth… on the moon.{\i0}
+Dialogue: 0,0:20:41.60,0:20:42.60,Default,,0,0,0,,{\i1}Shit.{\i0}
+Dialogue: 0,0:20:42.68,0:20:44.68,Default,,0,0,0,,{\i1}Can anyone capture this historic moment?{\i0}
+Dialogue: 0,0:20:44.76,0:20:46.43,Default,,0,0,0,,{\i1}-[dramatic music playing]{\i0}\N{\i1}-[crackling]{\i0}
+Dialogue: 0,0:20:46.51,0:20:47.80,Default,,0,0,0,,{\i1}All done over here.{\i0}
+Dialogue: 0,0:20:47.89,0:20:51.22,Default,,0,0,0,,{\i1}You know, it's a shame to undo{\i0}\N{\i1}all the great work you've done here.{\i0}
+Dialogue: 0,0:20:51.72,0:20:55.35,Default,,0,0,0,,{\i1}The reason I'm always hard{\i0}\N{\i1}on your inventions is to push you{\i0}
+Dialogue: 0,0:20:55.43,0:20:57.10,Default,,0,0,0,,{\i1}to be better than I was.{\i0}
+Dialogue: 0,0:20:57.18,0:21:00.31,Default,,0,0,0,,{\i1}-[heartfelt music playing]{\i0}\N{\i1}-I maybe should have told you that sooner.{\i0}
+Dialogue: 0,0:21:00.39,0:21:02.31,Default,,0,0,0,,{\i1}The truth is I'm a sad asshole{\i0}
+Dialogue: 0,0:21:02.39,0:21:05.06,Default,,0,0,0,,{\i1}who blew his career{\i0}\N{\i1}and his shot at fatherhood,{\i0}
+Dialogue: 0,0:21:05.14,0:21:06.60,Default,,0,0,0,,{\i1}and you deserve better.{\i0}
+Dialogue: 0,0:21:07.51,0:21:08.97,Default,,0,0,0,,{\i1}-[Rand grunts]{\i0}\N{\i1}-[Reagan screams]{\i0}
+Dialogue: 0,0:21:09.06,0:21:10.19,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:21:10.26,0:21:13.01,Default,,0,0,0,,{\i1}-[sinister music plays]{\i0}\N{\i1}-No traitor could be a daughter of mine.{\i0}
+Dialogue: 0,0:21:13.10,0:21:16.52,Default,,0,0,0,,{\i1}[DNA tester fizzles]{\i0}\N<span style="style2">Buzz, you are the father.{\i0}
+Dialogue: 0,0:21:16.60,0:21:17.60,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:21:17.68,0:21:19.89,Default,,0,0,0,,{\i1}-[heartfelt music playing]{\i0}\N{\i1}-Whoa, it's actually true?{\i0}
+Dialogue: 0,0:21:20.76,0:21:22.84,Default,,0,0,0,,{\i1}-[rumbling]{\i0}\N{\i1}-[dramatic music plays]{\i0}
+Dialogue: 0,0:21:24.97,0:21:26.14,Default,,0,0,0,,{\i1}[boosters shut down]{\i0}
+Dialogue: 0,0:21:26.22,0:21:28.68,Default,,0,0,0,,{\i1}[howling]{\i0}
+Dialogue: 0,0:21:28.76,0:21:30.22,Default,,0,0,0,,{\i1}[triumphant music playing]{\i0}
+Dialogue: 0,0:21:33.60,0:21:36.35,Default,,0,0,0,,{\i1}Ha ha! Suck my Earth ass, Buzz.{\i0}
+Dialogue: 0,0:21:36.43,0:21:39.01,Default,,0,0,0,,{\i1}[laughing]{\i0}
+Dialogue: 0,0:21:39.10,0:21:41.23,Default,,0,0,0,,{\i1}Wait, why is everyone{\i0}\N{\i1}looking so crestfallen?{\i0}
+Dialogue: 0,0:21:42.72,0:21:45.10,Default,,0,0,0,,{\i1}-[sad music plays]{\i0}\N{\i1}-No, it can't be true.{\i0}
+Dialogue: 0,0:21:45.76,0:21:48.84,Default,,0,0,0,,{\i1}Whether you're my dad or not,{\i0}\N{\i1}we are taking you back to Earth.{\i0}
+Dialogue: 0,0:21:48.93,0:21:51.26,Default,,0,0,0,,{\i1}I left Earth to beat a paternity test.{\i0}
+Dialogue: 0,0:21:51.35,0:21:53.14,Default,,0,0,0,,{\i1}-Not getting suckered in again!{\i0}\N{\i1}-[screams]{\i0}
+Dialogue: 0,0:21:53.22,0:21:56.30,Default,,0,0,0,,{\i1}There's plenty of moons{\i0}\N{\i1}out there to conquer,{\i0}
+Dialogue: 0,0:21:56.39,0:21:59.35,Default,,0,0,0,,{\i1}and this time {\i0}<span style="style2">I'll{\i0}{\i1} be first.{\i0}
+Dialogue: 0,0:21:59.43,0:22:01.22,Default,,0,0,0,,{\i1}[both] Screw you, asshole.{\i0}
+Dialogue: 0,0:22:03.01,0:22:04.97,Default,,0,0,0,,{\i1}["Taps" plays]{\i0}
+Dialogue: 0,0:22:05.06,0:22:06.98,Default,,0,0,0,,{\i1}He tried to kill us. Don't salute him.{\i0}
+Dialogue: 0,0:22:07.06,0:22:08.31,Default,,0,0,0,,{\i1}He's still Buzz Aldrin.{\i0}
+Dialogue: 0,0:22:08.39,0:22:11.06,Default,,0,0,0,,{\i1}Just think, how many people{\i0}\N{\i1}have walked on the moon?{\i0}
+Dialogue: 0,0:22:11.14,0:22:12.31,Default,,0,0,0,,{\i1}[both] All of us.{\i0}
+Dialogue: 0,0:22:14.47,0:22:16.14,Default,,0,0,0,,{\i1}A device that can control the moon.{\i0}
+Dialogue: 0,0:22:16.22,0:22:18.80,Default,,0,0,0,,{\i1}Gotta make sure{\i0}\N{\i1}this doesn't fall into the wrong hands.{\i0}
+Dialogue: 0,0:22:19.31,0:22:20.73,Default,,0,0,0,,{\i1}Earth warriors,{\i0}
+Dialogue: 0,0:22:20.81,0:22:23.31,Default,,0,0,0,,{\i1}you freed us{\i0}\N{\i1}from the tyranny of the Moon King.{\i0}
+Dialogue: 0,0:22:23.39,0:22:24.72,Default,,0,0,0,,{\i1}We'll take it from here.{\i0}
+Dialogue: 0,0:22:24.81,0:22:26.89,Default,,0,0,0,,{\i1}Have fun. Don't invent Facebook.{\i0}
+Dialogue: 0,0:22:26.97,0:22:28.55,Default,,0,0,0,,{\i1}[straining]{\i0}
+Dialogue: 0,0:22:28.64,0:22:31.31,Default,,0,0,0,,{\i1}Melvin, it's time{\i0}\N{\i1}to let go of the spotlight.{\i0}
+Dialogue: 0,0:22:31.39,0:22:34.10,Default,,0,0,0,,{\i1}It was never about the spotlight for me.{\i0}
+Dialogue: 0,0:22:34.18,0:22:36.18,Default,,0,0,0,,{\i1}It was an honor just to play a part.{\i0}
+Dialogue: 0,0:22:36.26,0:22:38.34,Default,,0,0,0,,{\i1}Oh, just drop me off in midtown.{\i0}
+Dialogue: 0,0:22:38.43,0:22:41.06,Default,,0,0,0,,{\i1}There's a cattle call{\i0}\N{\i1}for an adult-diaper commercial.{\i0}
+Dialogue: 0,0:22:41.14,0:22:42.72,Default,,0,0,0,,{\i1}[phone vibrating]{\i0}
+Dialogue: 0,0:22:43.31,0:22:45.56,Default,,0,0,0,,{\i1}[Reagan] {\i0}<span style="style2">Gigi, change of plans.{\i0}\N<span style="style2">We need Melvin back.{\i0}
+Dialogue: 0,0:22:45.64,0:22:47.97,Default,,0,0,0,,{\i1}-I hear you loud and clear.{\i0}\N{\i1}-[phone beeps off]{\i0}
+Dialogue: 0,0:22:48.06,0:22:49.19,Default,,0,0,0,,{\i1}We got renewed!{\i0}
+Dialogue: 0,0:22:49.26,0:22:51.84,Default,,0,0,0,,{\i1}-[Melvin] My goodness, this is great!{\i0}\N{\i1}-[Myc] Hollywood happy ending!{\i0}
+Dialogue: 0,0:22:51.93,0:22:54.68,Default,,0,0,0,,{\i1}The moon landing was fake. [grunts]{\i0}
+Dialogue: 0,0:22:54.76,0:22:56.55,Default,,0,0,0,,{\i1}I am back, folks.{\i0}
+Dialogue: 0,0:22:56.64,0:22:59.93,Default,,0,0,0,,{\i1}[mysterious music playing]{\i0}
+Dialogue: 0,0:23:00.01,0:23:01.64,Default,,0,0,0,,{\i1}Sweet. Free space dog.{\i0}
+Dialogue: 0,0:23:01.72,0:23:02.55,Default,,0,0,0,,{\i1}[dog panting]{\i0}
+Dialogue: 0,0:23:03.18,0:23:05.81,Default,,0,0,0,,{\i1}Look, this whole thing with Buzz,{\i0}\N{\i1}it doesn't matter.{\i0}
+Dialogue: 0,0:23:05.89,0:23:08.60,Default,,0,0,0,,{\i1}You're the reason why I am who I am.{\i0}
+Dialogue: 0,0:23:08.68,0:23:10.85,Default,,0,0,0,,{\i1}I'll always think of you as a daughter.{\i0}
+Dialogue: 0,0:23:11.35,0:23:13.18,Default,,0,0,0,,{\i1}I just hope, in time,{\i0}
+Dialogue: 0,0:23:13.68,0:23:16.31,Default,,0,0,0,,{\i1}you could still be{\i0}\N{\i1}a compatible organ donor.{\i0}
+Dialogue: 0,0:23:16.39,0:23:19.56,Default,,0,0,0,,{\i1}-Hey, this has the wrong microchip.{\i0}\N{\i1}-What the hell, dill-hole?{\i0}
+Dialogue: 0,0:23:19.64,0:23:21.77,Default,,0,0,0,,{\i1}I told you to pull out the {\i0}<span style="style2">left{\i0}{\i1} microchip.{\i0}
+Dialogue: 0,0:23:21.85,0:23:23.10,Default,,0,0,0,,{\i1}Isn't the moon like Australia?{\i0}
+Dialogue: 0,0:23:23.18,0:23:25.76,Default,,0,0,0,,{\i1}Like, everything's upside down,{\i0}\N{\i1}so left would be right here.{\i0}
+Dialogue: 0,0:23:25.85,0:23:27.18,Default,,0,0,0,,{\i1}[both] Damn it, Brett!{\i0}
+Dialogue: 0,0:23:28.06,0:23:28.89,Default,,0,0,0,,{\i1}[beeps]{\i0}
+Dialogue: 0,0:23:28.97,0:23:31.85,Default,,0,0,0,,{\i1}[DNA tester beeps]{\i0}\N<span style="style2">Rand, you are the father.{\i0}
+Dialogue: 0,0:23:31.93,0:23:33.31,Default,,0,0,0,,{\i1}-What?{\i0}\N{\i1}-I knew it.{\i0}
+Dialogue: 0,0:23:33.39,0:23:36.06,Default,,0,0,0,,{\i1}You got half your mother's genes{\i0}\N{\i1}and half blessed with mine.{\i0}
+Dialogue: 0,0:23:36.14,0:23:39.10,Default,,0,0,0,,{\i1}Actually, I tweaked your DNA{\i0}\N{\i1}in the womb, so it's more like 60/40.{\i0}
+Dialogue: 0,0:23:39.18,0:23:41.10,Default,,0,0,0,,{\i1}Didn't want you getting{\i0}\N{\i1}too much of her judginess.{\i0}
+Dialogue: 0,0:23:41.18,0:23:43.26,Default,,0,0,0,,{\i1}Jesus, Dad, not okay.{\i0}
+Dialogue: 0,0:23:43.35,0:23:45.14,Default,,0,0,0,,{\i1}Well, obviously, it didn't work.{\i0}
+Dialogue: 0,0:23:45.22,0:23:46.18,Default,,0,0,0,,{\i1}Come on.{\i0}
+Dialogue: 0,0:23:46.26,0:23:48.22,Default,,0,0,0,,{\i1}Let's just enjoy the ride home, huh?{\i0}
+Dialogue: 0,0:23:48.31,0:23:49.89,Default,,0,0,0,,{\i1}-Road trip!{\i0}\N{\i1}-[pop music playing]{\i0}
+Dialogue: 0,0:23:49.97,0:23:51.51,Default,,0,0,0,,{\i1}♪ I like to slam the jam ♪{\i0}
+Dialogue: 0,0:23:51.60,0:23:53.48,Default,,0,0,0,,{\i1}♪ I like to slam the jam ♪{\i0}
+Dialogue: 0,0:23:53.56,0:23:55.52,Default,,0,0,0,,{\i1}♪ I like to slam the jam ♪{\i0}
+Dialogue: 0,0:23:55.60,0:23:57.73,Default,,0,0,0,,{\i1}-Hi there. I'm Magic Myc.{\i0}\N{\i1}-[gentle piano music playing]{\i0}
+Dialogue: 0,0:23:57.81,0:24:00.39,Default,,0,0,0,,{\i1}If you're enjoying this at home,{\i0}\N{\i1}we've had some fun tonight,{\i0}
+Dialogue: 0,0:24:00.47,0:24:03.14,Default,,0,0,0,,{\i1}but the truth is,{\i0}\N{\i1}the moon landing was real.{\i0}
+Dialogue: 0,0:24:03.22,0:24:06.18,Default,,0,0,0,,{\i1}So on behalf of{\i0}<span style="style2"> Inside Job,{\i0}\N{\i1}let me just say…{\i0}
+Dialogue: 0,0:24:06.26,0:24:09.30,Default,,0,0,0,,{\i1}[Cognito team sighs]{\i0}\N{\i1}Don't sue us, Buzz Aldrin.{\i0}
+Dialogue: 0,0:24:09.39,0:24:13.31,Default,,0,0,0,,{\i1}[gentle piano music continues, ends]{\i0}
+Dialogue: 0,0:24:14.39,0:24:16.31,Default,,0,0,0,,{\i1}[electronic music playing]{\i0}
